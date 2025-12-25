@@ -1,0 +1,29 @@
+{
+  "name": "@kv/calm-docgen",
+  "version": "0.1.0",
+  "description": "CALM 1.x documentation generator for Docusaurus (classic layout) using Handlebars templates.",
+  "bin": {
+    "calm-docgen": "src/cli.js"
+  },
+  "type": "commonjs",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "echo \"No build step yet\"",
+    "start": "node src/cli.js"
+  },
+  "keywords": [
+    "calm",
+    "architecture",
+    "documentation",
+    "docusaurus",
+    "mermaid"
+  ],
+  "author": "KV",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.0.0",
+    "handlebars": "^4.7.8",
+    "fs-extra": "^11.2.0",
+    "path": "^0.12.7"
+  }
+}

@@ -1,0 +1,48 @@
+# {{name}}
+
+_Type: {{type}}_
+
+{{description}}
+
+## Inputs
+{{#if inputs.length}}
+- {{#each inputs}}{{this}}{{/each}}
+{{else}}
+_No inputs defined._
+{{/if}}
+
+## Outputs
+{{#if outputs.length}}
+- {{#each outputs}}{{this}}{{/each}}
+{{else}}
+_No outputs defined._
+{{/if}}
+
+## Tags
+{{#if tags.length}}
+- {{#each tags}}{{this}}{{/each}}
+{{else}}
+_No tags defined._
+{{/if}}
+
+## Outbound Relationships
+{{#if outbound.length}}
+| To | Type | Description |
+|----|------|-------------|
+{{#each outbound}}
+| {{target}} | {{type}} | {{description}} |
+{{/each}}
+{{else}}
+_No outbound relationships._
+{{/if}}
+
+## Inbound Relationships
+{{#if inbound.length}}
+| From | Type | Description |
+|------|------|-------------|
+{{#each inbound}}
+| {{source}} | {{type}} | {{description}} |
+{{/each}}
+{{else}}
+_No inbound relationships._
+{{/if}}

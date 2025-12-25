@@ -1,0 +1,23 @@
+module.exports = {
+  docs: [
+    'overview',
+    {
+      type: 'category',
+      label: 'Components',
+      items: [
+        {{#each components}}
+        'components/{{id}}',
+        {{/each}}
+      ]
+    },
+    {
+      type: 'category',
+      label: 'Diagrams',
+      items: [
+        'diagrams/sequence',
+        'diagrams/components'
+      ]
+    },
+    'relationships'
+  ]
+};
